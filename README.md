@@ -10,10 +10,18 @@ A bilingual (Arabic / English) cybersecurity-awareness game. Each correct answer
 - 12 scenario questions: phishing, MFA, ransomware, social engineering, backups (3-2-1), least privilege
 - SVG shield that is generated in code, plus a 20-second timer, streaks and ranks
 - Instant Arabic ⇄ English switch with RTL/LTR layout
-- Zero dependencies, so it runs in a single `index.html` file
+- Zero dependencies: plain HTML, CSS and JavaScript
 
 ## Use it in training
-Open it on the projector at the start of an awareness session, or share the link with trainees as a warm-up. To add questions, append an object to the `BANK` array in `index.html`.
+Open it on the projector at the start of an awareness session, or share the link with trainees as a warm-up. To add questions, append an object to the `BANK` array in `js/app.js`.
+
+## Project structure
+```
+index.html      markup
+css/style.css   styles (brand palette, RTL/LTR layout)
+js/i18n.js      Arabic/English interface switch
+js/app.js       application logic
+```
 
 ---
 Built by **Dalia Alotibi** · IT & Cybersecurity Trainer
