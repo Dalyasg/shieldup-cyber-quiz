@@ -6,8 +6,6 @@ A bilingual (Arabic / English) cybersecurity-awareness game. Each correct answer
 
 **▶ Play:** https://dalyasg.github.io/shieldup-cyber-quiz/
 
-![Preview](preview.jpg)
-
 ## Features
 - 12 scenario questions: phishing, MFA, ransomware, social engineering, backups (3-2-1), least privilege
 - SVG shield that is generated in code, plus a 20-second timer, streaks and ranks
